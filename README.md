@@ -148,6 +148,7 @@ python3 main.py data/case_shortage.json
 Использованные библиотеки:
 
 json — стандартная библиотека Python;
+sys — стандартная библиотека Python;
 decimal — стандартная библиотека Python.
 
 ## Ответы на вопросы
